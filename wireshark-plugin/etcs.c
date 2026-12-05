@@ -1,12 +1,13 @@
 #include <ws_version.h>
 
-#if (WIRESHARK_VERSION_MAJOR != 4 || ( \
-WIRESHARK_VERSION_MINOR != 0 && \
-WIRESHARK_VERSION_MINOR != 2 && \
-WIRESHARK_VERSION_MINOR != 4 && \
-WIRESHARK_VERSION_MINOR != 6 \
-))
-#warning "Only tested with Wireshark versions 4.0, 4.2, 4.4, 4.6"
+#if ! ( \
+(WIRESHARK_VERSION_MAJOR == 4 && WIRESHARK_VERSION_MINOR == 0) || \
+(WIRESHARK_VERSION_MAJOR == 4 && WIRESHARK_VERSION_MINOR == 2) || \
+(WIRESHARK_VERSION_MAJOR == 4 && WIRESHARK_VERSION_MINOR == 4) || \
+(WIRESHARK_VERSION_MAJOR == 4 && WIRESHARK_VERSION_MINOR == 6) || \
+(WIRESHARK_VERSION_MAJOR == 5 && WIRESHARK_VERSION_MINOR == 0) \
+)
+#warning "Only tested with Wireshark versions 4.0, 4.2, 4.4, 4.6, 5.0"
 #endif
 
 #define WS_BUILD_DLL
