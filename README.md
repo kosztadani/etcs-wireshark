@@ -136,4 +136,4 @@ To upgrade locked dependencies:
 
 [ETCS B4 R1][ETCS B4 R1]
 
-[ETCS B4 R1]: https://www.era.europa.eu/era-folder/1-ccs-tsi-appendix-mandatory-specifications-etcs-b4-r1-rmr-gsm-r-b1-mr1-frmcs-b0-ato-b1
+[ETCS B4 R1]: https://www.era.europa.eu/era-folder/archived-set-specifications-3-etcs-b3-r2-gsm-r-b1
