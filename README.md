@@ -1,6 +1,6 @@
 # ETCS Wireshark
 
-Tooling to dissect [ETCS (European Train Control System)][ETCS B4 R1]
+Tooling to dissect [ETCS (European Train Control System)][ETCS B3 R2]
 messages with Wireshark.
 
 Currently, the application layer specified in SUBSET-026-8 is supported.
@@ -9,7 +9,7 @@ Currently, the application layer specified in SUBSET-026-8 is supported.
 
 ## Java application (MDB to PCAPNG)
 
-This is an application to convert MDB files from [ETCS B4 R1][ETCS B4 R1]
+This is an application to convert MDB files from [ETCS B3 R2][ETCS B3 R2]
 SUBSET-076-6-3 into fake PCAPNG files for testing.
 
 Supported Java version: 21.
@@ -134,6 +134,6 @@ To upgrade locked dependencies:
 
 ## References
 
-[ETCS B4 R1][ETCS B4 R1]
+[ETCS B3 R2][ETCS B3 R2]
 
-[ETCS B4 R1]: https://www.era.europa.eu/era-folder/archived-set-specifications-3-etcs-b3-r2-gsm-r-b1
+[ETCS B3 R2]: https://www.era.europa.eu/era-folder/archived-set-specifications-3-etcs-b3-r2-gsm-r-b1
